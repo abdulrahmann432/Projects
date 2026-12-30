@@ -1,0 +1,28 @@
+!
+service password-encryption
+!
+hostname R1
+!
+enable secret 9 $9$EXAMPLEHASH
+!
+username admin privilege 15 secret 9 $9$EXAMPLEHASH
+!
+no ip http server
+ip ssh version 2
+!
+interface GigabitEthernet0/0
+ ip address 192.168.1.1 255.255.255.0
+ no shutdown
+!
+access-list 10 permit 192.168.1.0 0.0.0.255
+logging host 192.168.1.50
+banner login ^CAuthorized access only^C
+!
+line con 0
+line vty 0 4
+ access-class 10 in
+ exec-timeout 5 0
+ login local
+ transport input ssh
+!
+end

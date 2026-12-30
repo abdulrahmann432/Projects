@@ -1,0 +1,19 @@
+Jan 10 03:12:00 web1 sshd[2000]: Failed password for root from 203.0.113.7 port 50000 ssh2
+Jan 10 03:12:04 web1 sshd[2001]: Failed password for invalid user admin from 203.0.113.7 port 50001 ssh2
+Jan 10 03:12:08 web1 sshd[2002]: Failed password for invalid user test from 203.0.113.7 port 50002 ssh2
+Jan 10 03:12:12 web1 sshd[2003]: Failed password for invalid user oracle from 203.0.113.7 port 50003 ssh2
+Jan 10 03:12:16 web1 sshd[2004]: Failed password for invalid user ubuntu from 203.0.113.7 port 50004 ssh2
+Jan 10 03:12:20 web1 sshd[2005]: Failed password for invalid user admin from 203.0.113.7 port 50005 ssh2
+Jan 10 03:12:24 web1 sshd[2006]: Failed password for invalid user guest from 203.0.113.7 port 50006 ssh2
+Jan 10 03:12:28 web1 sshd[2007]: Failed password for invalid user postgres from 203.0.113.7 port 50007 ssh2
+Jan 10 04:40:00 web1 sshd[2008]: Failed password for sara from 198.51.100.23 port 50008 ssh2
+Jan 10 04:40:07 web1 sshd[2009]: Failed password for sara from 198.51.100.23 port 50009 ssh2
+Jan 10 04:40:14 web1 sshd[2010]: Failed password for sara from 198.51.100.23 port 50010 ssh2
+Jan 10 04:40:21 web1 sshd[2011]: Failed password for sara from 198.51.100.23 port 50011 ssh2
+Jan 10 04:40:28 web1 sshd[2012]: Failed password for sara from 198.51.100.23 port 50012 ssh2
+Jan 10 04:40:35 web1 sshd[2013]: Failed password for sara from 198.51.100.23 port 50013 ssh2
+Jan 10 04:41:02 web1 sshd[2014]: Accepted password for sara from 198.51.100.23 port 50014 ssh2
+Jan 10 08:59:10 web1 sshd[2015]: Failed password for omar from 192.0.2.15 port 50015 ssh2
+Jan 10 08:59:21 web1 sshd[2016]: Accepted password for omar from 192.0.2.15 port 50016 ssh2
+Jan 10 09:30:00 web1 sshd[2017]: Accepted password for sara from 192.0.2.16 port 50017 ssh2
+Jan 10 09:31:00 web1 sshd[2100]: Connection closed by 192.0.2.16 port 50100

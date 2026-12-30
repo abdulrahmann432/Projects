@@ -22,7 +22,7 @@
         marker: { color: "rgba(255, 99, 71, 0.7)" }
       }];
       const barLayout = {
-        title: { text: "Election results Poland 2023" },
+        title: { text: "Share of votes (%)" },
         yaxis: { title: { text: "Percentage (%)" } }
       };
       Plotly.newPlot("barChart", barData, barLayout);
@@ -36,7 +36,7 @@
         hole: 0.4
       }];
       const pieLayout = {
-        title: { text: "Election results Poland 2023" }
+        title: { text: "Share of seats (%)" }
       };
       Plotly.newPlot("pieChart", pieData, pieLayout);
     </script>
